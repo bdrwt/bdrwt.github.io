@@ -1,0 +1,164 @@
+{
+  "trustName": "Baggavalli Doddasomappa Rural Welfare Trust",
+  "shortName": "Baggavalli Rural Welfare Trust",
+  "tagline": "Committed to transforming the lives of rural youth through education, experiential learning, and community well-being.",
+  "hero": {
+    "headline": "Empowering Baggavalli through education and village well-being.",
+    "subheadline": "Founded in 1997 in memory of Doddasomappa, our community-driven Trust strengthens Baggavalli’s High School, Primary School, and broader village empowerment through learning, scholarships, and health.",
+    "image": "villageclass.jpg",
+    "imageAlt": "Students walking along a sunlit village road to school in Baggavalli",
+    "videoUrl": "",
+    "caption": "Baggavalli, Karnataka · Supporting our High School, Primary School & village community since 1997"
+  },
+  "schoolName": "Government High School, Baggavalli",
+  "location": "Baggavalli Village, Tarikere Taluk, Chikkamagaluru District, Karnataka, India",
+  "contact": {
+    "email": "contact@baggavallitrust.org",
+    "phoneDisplay": "+91 98XXX XXXXX",
+    "phoneRaw": "+919800000000",
+    "whatsappNumber": "919800000000",
+    "officeHours": "Mon – Sat · 9:30 AM – 5:30 PM IST",
+    "formEndpoint": ""
+  },
+  "transparency": {
+    "registrationNote": "Founded in 1997 · Two-generation rural welfare trust serving Baggavalli",
+    "taxBenefitNote": "Official trust receipts provided for all contributions — reach out for 80G details",
+    "directImpactNote": "Stewarded on the ground in Baggavalli alongside teachers, parents, and village elders so resources reach students directly."
+  },
+  "impactStats": [
+    {
+      "value": "1997",
+      "label": "Founded",
+      "detail": "Nearly three decades of continuous service in Baggavalli"
+    },
+    {
+      "value": "2 Schools",
+      "label": "High & Primary",
+      "detail": "Supporting students from early primary grades through high school"
+    },
+    {
+      "value": "2 Generations",
+      "label": "Stewardship",
+      "detail": "From Founder B.S. Somashekar to Lt Gen B.S. Raju (Retd.)"
+    },
+    {
+      "value": "Village-Wide",
+      "label": "Holistic Reach",
+      "detail": "Education, scholarships, village cleanliness, medical camps & community upliftment"
+    }
+  ],
+  "leadership": [
+    {
+      "name": "Lt Gen B.S. Raju (Retd.)",
+      "role": "Trustee · 2nd Generation",
+      "photo": "",
+      "bio": "Son of Founder Mr. B.S. Somashekar. Now settled in Baggavalli, leading on-the-ground development across the High School, Primary School, and village empowerment."
+    },
+    {
+      "name": "Local School Coordinator (Placeholder)",
+      "role": "Education Liaison · Baggavalli",
+      "photo": "",
+      "bio": "Coordinating day-to-day school programs, teacher partnerships, and student support across Baggavalli."
+    },
+    {
+      "name": "Village Welfare Representative (Placeholder)",
+      "role": "Community Advisor · Baggavalli",
+      "photo": "",
+      "bio": "Placeholder advisor profile representing village elders and parents who guide cleanliness drives, medical camps, and community priorities."
+    }
+  ],
+  "voices": [
+    {
+      "quote": "Seeing our children perform with confidence on Annual Day and conduct real science experiments in class reminds the entire village why our schools matter so deeply.",
+      "author": "Smt. Kavitha R. (Sample)",
+      "role": "Science Faculty · Government High School",
+      "photo": ""
+    },
+    {
+      "quote": "Many of us who walked through the portals of Baggavalli High School with the Trust’s encouragement went on to higher studies and careers we never imagined possible.",
+      "author": "Rakesh M. (Sample)",
+      "role": "Alumnus, Class of 2012 · High School",
+      "photo": ""
+    },
+    {
+      "quote": "Regular medical camps, village cleanliness drives, and timely notebooks mean our younger children at the primary school can focus on learning with dignity every day.",
+      "author": "Smt. Manjula S. (Sample)",
+      "role": "Parent · Baggavalli Primary School",
+      "photo": ""
+    }
+  ],
+  "supporters": {
+    "showSection": true,
+    "heading": "Donors, Partners & Well-Wishers",
+    "intro": "Our work in Baggavalli is sustained by generous family patronage, alumni, and community well-wishers who invest in our students’ futures.",
+    "partners": [
+      {
+        "name": "Doddasomappa Family Endowment",
+        "type": "Founding Patron",
+        "logo": "assets/images/placeholders/partner-endowment.svg",
+        "url": ""
+      },
+      {
+        "name": "Baggavalli Alumni Association",
+        "type": "Alumni Well-Wishers (Sample)",
+        "logo": "assets/images/placeholders/partner-alumni.svg",
+        "url": ""
+      },
+      {
+        "name": "Volunteer Medical & STEM Mentors",
+        "type": "Program Partners (Sample)",
+        "logo": "",
+        "url": ""
+      },
+      {
+        "name": "Friends of Baggavalli",
+        "type": "Community Donors (Sample)",
+        "logo": "",
+        "url": ""
+      }
+    ]
+  },
+  "donation": {
+    "heading": "Support our schools and village in Baggavalli",
+    "intro": "Whether you wish to support Baggavalli’s High School, strengthen our Primary School, fund student scholarships, or contribute to village health and empowerment, we would love to connect with you personally.",
+    "causes": [
+      {
+        "title": "High School Infrastructure, Labs & Scholarships",
+        "tag": "High School",
+        "description": "Support modern classrooms, science experiments, digital literacy, library books, and scholarships so no high school student drops out."
+      },
+      {
+        "title": "Primary School Classrooms & Learning Kits",
+        "tag": "Primary School",
+        "description": "Provide foundational books, notebooks, classroom upgrades, and joyful learning resources for Baggavalli’s youngest students."
+      },
+      {
+        "title": "Village Cleanliness, Medical Camps & Empowerment",
+        "tag": "Village Empowerment",
+        "description": "Fund village cleanliness drives, sanitation initiatives, medical checkup camps, nutrition drives, and community welfare programs."
+      },
+      {
+        "title": "Sponsor a School Event or Celebration",
+        "tag": "Community Spirit",
+        "description": "Co-sponsor Annual Day prizes, student recognition awards, workshops, or community gatherings in Baggavalli."
+      }
+    ],
+    "showBankDetails": false,
+    "bankName": "Update Bank Name in CMS",
+    "accountName": "Baggavalli Doddasomappa Rural Welfare Trust",
+    "accountNumber": "XXXXXXXXXXXX",
+    "ifscCode": "XXXX0000000",
+    "branch": "Baggavalli / Nearest Branch",
+    "upiId": "bdrwt@upi"
+  },
+  "instagram": {
+    "handle": "@baggavallitrust",
+    "profileUrl": "",
+    "embedUrl": ""
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
+  }
+}

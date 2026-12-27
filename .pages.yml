@@ -1,0 +1,363 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: activities
+    label: School Activities & Posts
+    type: file
+    path: data/activities.json
+    fields:
+      - name: activities
+        label: Activity Posts
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title} ({fields.date})"
+        fields:
+          - name: title
+            label: Activity Title
+            type: string
+            required: true
+            description: "Example: Annual Day Function 2026"
+          - name: slug
+            label: URL Slug (Optional)
+            type: string
+            required: false
+            description: Short web link name without spaces (e.g., annual-day-2026). Leave blank to auto-generate from the title.
+          - name: date
+            label: Event Date
+            type: date
+            required: true
+          - name: published
+            label: Published
+            type: boolean
+            default: true
+            description: Uncheck to save as a draft without showing on the live website.
+          - name: focusArea
+            label: Focus Area
+            type: select
+            required: true
+            description: Links this post to the matching section on the Our Work page and Focus Area filter.
+            options:
+              values:
+                - High School
+                - Primary School
+                - Village Empowerment
+          - name: category
+            label: Activity Type / Tag
+            type: select
+            required: true
+            options:
+              values:
+                - Celebrations
+                - Education & STEM
+                - Infrastructure
+                - Scholarships
+                - Health & Hygiene
+                - Community
+          - name: location
+            label: Location
+            type: string
+            default: Government High School, Baggavalli
+          - name: highlightBadge
+            label: Participation / Impact Badge
+            type: string
+            description: Short highlight shown inside the story (e.g., 250+ Students & Villagers)
+          - name: coverImage
+            label: Cover Photo
+            type: image
+            required: true
+            description: Main landscape photo used on the activity card and story banner.
+          - name: coverAlt
+            label: Cover Photo Description (SEO Alt Text)
+            type: string
+            description: Brief description of the photo for accessibility and Google Search.
+          - name: summary
+            label: Short Summary
+            type: text
+            required: true
+            description: 2-3 sentences shown on the activity card preview.
+          - name: story
+            label: Full Story
+            type: rich-text
+            required: true
+            description: Full write-up of the activity, moments, quotes, and outcomes.
+          - name: highlights
+            label: Key Highlights
+            type: string
+            list: true
+            description: Bullet points summarizing key takeaways from the event.
+          - name: gallery
+            label: Photo Gallery
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.caption}"
+            fields:
+              - name: photo
+                label: Photo
+                type: image
+                required: true
+              - name: caption
+                label: Caption
+                type: string
+
+  - name: site
+    label: Site, Contact & Donation Settings
+    type: file
+    path: data/site.json
+    fields:
+      - name: trustName
+        label: Trust Full Name
+        type: string
+        required: true
+      - name: shortName
+        label: Short Name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: text
+      - name: hero
+        label: Homepage Mission Hero
+        type: object
+        fields:
+          - name: headline
+            label: Mission Headline
+            type: string
+            required: true
+          - name: subheadline
+            label: Mission Description
+            type: text
+          - name: image
+            label: Hero Image
+            type: image
+            description: Wide landscape photo shown under the mission statement.
+          - name: imageAlt
+            label: Hero Image Description
+            type: string
+          - name: videoUrl
+            label: Hero Video URL (Optional MP4)
+            type: string
+            description: Optional MP4 video path or URL. If set, displays a looping muted video instead of the hero image.
+          - name: caption
+            label: Hero Caption
+            type: string
+      - name: schoolName
+        label: Partner School Name
+        type: string
+      - name: location
+        label: Village & Address
+        type: string
+      - name: contact
+        label: Contact Details
+        type: object
+        fields:
+          - name: email
+            label: Trust Email Address
+            type: string
+          - name: phoneDisplay
+            label: Phone Number (Display)
+            type: string
+          - name: phoneRaw
+            label: Phone Number (Clickable tel link)
+            type: string
+          - name: whatsappNumber
+            label: WhatsApp Number (Country code + digits, no +)
+            type: string
+            description: "Example: 919845012345"
+          - name: officeHours
+            label: Best Time to Reach
+            type: string
+          - name: formEndpoint
+            label: Form Endpoint URL (Optional - Formspree / Web3Forms)
+            type: string
+            description: Leave blank to send inquiries directly via WhatsApp or Email.
+      - name: transparency
+        label: Trust Registration & Transparency
+        type: object
+        fields:
+          - name: registrationNote
+            label: Registration Status / Number
+            type: string
+          - name: taxBenefitNote
+            label: Tax Exemption / Receipt Note
+            type: string
+          - name: directImpactNote
+            label: Governance Commitment
+            type: text
+      - name: impactStats
+        label: Impact at a Glance (Key Numbers)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.value} — {fields.label}"
+        fields:
+          - name: value
+            label: Number / Metric
+            type: string
+          - name: label
+            label: Label
+            type: string
+          - name: detail
+            label: Short Note
+            type: string
+      - name: leadership
+        label: Leadership & Trustees
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name} — {fields.role}"
+        fields:
+          - name: name
+            label: Full Name
+            type: string
+            required: true
+          - name: role
+            label: Role / Title
+            type: string
+          - name: photo
+            label: Portrait Photo (Optional)
+            type: image
+          - name: bio
+            label: Short Bio
+            type: text
+      - name: voices
+        label: Voices from Baggavalli (Quotes)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.author} ({fields.role})"
+        fields:
+          - name: quote
+            label: Quote
+            type: text
+            required: true
+          - name: author
+            label: Name / Attribution
+            type: string
+          - name: role
+            label: Role (e.g., Alumnus, Teacher, Parent)
+            type: string
+          - name: photo
+            label: Portrait Photo (Optional)
+            type: image
+      - name: supporters
+        label: Donors, Partners & Well-Wishers
+        type: object
+        fields:
+          - name: showSection
+            label: Show Donors & Partners Section
+            type: boolean
+            default: true
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: intro
+            label: Intro Text
+            type: text
+          - name: partners
+            label: Donor / Partner Names & Logos
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.name} ({fields.type})"
+            fields:
+              - name: name
+                label: Donor or Organization Name
+                type: string
+                required: true
+              - name: type
+                label: Recognition Label (e.g., Patron, CSR Partner, Alumni)
+                type: string
+              - name: logo
+                label: Organization Logo (Optional)
+                type: image
+              - name: url
+                label: Website Link (Optional)
+                type: string
+      - name: donation
+        label: Donation & Support Section
+        type: object
+        fields:
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: intro
+            label: Introduction Text
+            type: text
+          - name: causes
+            label: Ways to Support
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.title}"
+            fields:
+              - name: title
+                label: Cause Title
+                type: string
+              - name: tag
+                label: Suggested Focus Tag
+                type: string
+              - name: description
+                label: Description
+                type: text
+          - name: showBankDetails
+            label: Display Bank & UPI Details Publicly
+            type: boolean
+            default: false
+            description: Turn on only after filling in verified trust bank and UPI details below.
+          - name: bankName
+            label: Bank Name
+            type: string
+          - name: accountName
+            label: Account Holder Name
+            type: string
+          - name: accountNumber
+            label: Account Number
+            type: string
+          - name: ifscCode
+            label: IFSC Code
+            type: string
+          - name: branch
+            label: Branch
+            type: string
+          - name: upiId
+            label: UPI ID
+            type: string
+      - name: instagram
+        label: Instagram Feed & Embed
+        type: object
+        fields:
+          - name: handle
+            label: Instagram Handle
+            type: string
+            description: "Example: @baggavallitrust"
+          - name: profileUrl
+            label: Instagram Profile URL
+            type: string
+            description: "Example: https://instagram.com/baggavallitrust"
+          - name: embedUrl
+            label: Instagram Widget Embed URL (Optional)
+            type: string
+            description: Paste an iframe widget URL (e.g., Behold.so or SnapWidget) to display a live Instagram feed on the homepage.
+      - name: social
+        label: Social Links (Optional)
+        type: object
+        fields:
+          - name: facebook
+            label: Facebook Page URL
+            type: string
+          - name: instagram
+            label: Instagram Profile URL
+            type: string
+          - name: youtube
+            label: YouTube Channel URL
+            type: string

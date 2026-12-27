@@ -3,276 +3,641 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Baggavalli Doddasomappa Rural Welfare Trust - Empowering Rural India Through Education</title>
+    <title>Baggavalli Doddasomappa Rural Welfare Trust | Baggavalli</title>
     <link rel="icon" type="image/jpeg" href="baggavallitrust.jpg">
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Baggavalli Doddasomappa Rural Welfare Trust is a community-driven initiative dedicated to uplifting rural youth through education and well-being. Empowering rural India, one student at a time.">
-    <meta name="keywords" content="rural welfare trust, education, rural development, Baggavalli, Doddasomappa, rural youth, community service, India, rural education, welfare trust">
+    <link rel="apple-touch-icon" href="baggavallitrust.jpg">
+    <meta name="theme-color" content="#ffffff">
+
+    <meta name="description" content="Founded in 1997 in Baggavalli, Chikkamagaluru, Karnataka, the Trust supports the High School, Primary School, medical camps, and village cleanliness.">
     <meta name="author" content="Baggavalli Doddasomappa Rural Welfare Trust">
     <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph Meta Tags for Social Media -->
+    <link rel="canonical" href="https://baggavallitrust.org/">
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
     <meta property="og:title" content="Baggavalli Doddasomappa Rural Welfare Trust">
-    <meta property="og:description" content="Empowering rural India through education and community development. A community-driven initiative dedicated to uplifting rural youth.">
+    <meta property="og:description" content="Empowering Baggavalli, Karnataka since 1997 through High School &amp; Primary School education, scholarships, medical camps, and village cleanliness.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://baggavallitrust.org">
-    <meta property="og:image" content="https://baggavallitrust.org/baggavallitrust.jpg">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://baggavallitrust.org/">
+    <meta property="og:image" content="https://baggavallitrust.org/villageclass.jpg">
+    <meta property="og:image:alt" content="Students walking to school in Baggavalli, Karnataka">
     <meta property="og:site_name" content="Baggavalli Doddasomappa Rural Welfare Trust">
-    
-    <!-- Twitter Card Meta Tags -->
+
+    <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Baggavalli Doddasomappa Rural Welfare Trust">
-    <meta name="twitter:description" content="Empowering rural India through education and community development.">
-    <meta name="twitter:image" content="https://baggavallitrust.org/baggavallitrust.jpg">
-    
-    <!-- Additional SEO Meta Tags -->
-    <meta name="language" content="English">
-    <meta name="geo.region" content="IN">
-    <meta name="geo.country" content="India">
-    <meta name="distribution" content="global">
-    <meta name="rating" content="general">
-    <meta name="revisit-after" content="7 days">
-    <link rel="canonical" href="https://baggavallitrust.org">
-    <!-- Tailwind CSS CDN -->
+    <meta name="twitter:description" content="Empowering Baggavalli, Karnataka since 1997 through school education, scholarships, medical camps, and village cleanliness.">
+    <meta name="twitter:image" content="https://baggavallitrust.org/villageclass.jpg">
+
+    <!-- Clean Geometric & Neo-Grotesque Sans Typography (DM Sans + Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Use Inter font family -->
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "NGO",
+          "name": "Baggavalli Doddasomappa Rural Welfare Trust",
+          "alternateName": "BDRWT",
+          "url": "https://baggavallitrust.org/",
+          "logo": "https://baggavallitrust.org/baggavallitrust.jpg",
+          "image": "https://baggavallitrust.org/villageclass.jpg",
+          "foundingDate": "1997",
+          "founder": {
+            "@type": "Person",
+            "name": "B.S. Somashekar"
+          },
+          "description": "Founded in 1997 in memory of Doddasomappa, a rural welfare trust supporting Baggavalli's High School, Primary School, medical camps, and village cleanliness in Chikkamagaluru, Karnataka.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Baggavalli, Tarikere",
+            "addressRegion": "Karnataka",
+            "addressCountry": "IN"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 13.6939,
+            "longitude": 75.9739
+          },
+          "areaServed": "Baggavalli, Chikkamagaluru District, Karnataka, India",
+          "knowsAbout": ["Rural Education", "Government High School", "Primary School", "Scholarships", "Village Cleanliness", "Medical Camps"]
+        },
+        {
+          "@type": "WebSite",
+          "name": "Baggavalli Doddasomappa Rural Welfare Trust",
+          "url": "https://baggavallitrust.org/"
         }
-        /* This CSS ensures the fixed header doesn't cover the content when you scroll to an anchor link */
-        section {
-            scroll-margin-top: 8rem; /* Adjusted for the taller header */
-        }
-        
-        /* Mobile menu styles */
-        @media (max-width: 768px) {
-            section {
-                scroll-margin-top: 12rem; /* Extra space for mobile menu */
-            }
-        }
-    </style>
+      ]
+    }
+    </script>
 </head>
-<body class="font-sans text-[#2c3e50] bg-[#f9f7f4] min-h-screen">
+<body data-page="home" class="bg-[#ffffff] text-[#111111] min-h-screen flex flex-col">
 
-    <!-- Header with Navigation -->
-    <header class="fixed top-0 left-0 w-full bg-white z-50 shadow-sm">
-        <nav class="container mx-auto px-6 py-6 flex items-center justify-between">
-            <div class="flex items-center space-x-4">
-                <img src="baggavallitrust.jpg" alt="Baggavalli Doddasomappa Rural Welfare Trust Logo" class="h-20 w-20 md:h-24 md:w-24 object-contain rounded-full shadow-lg border-4 border-white" />
-                <span class="text-[#0d2244] font-bold text-lg hidden md:block">Baggavalli Doddasomappa Rural Welfare Trust</span>
-                <span class="text-[#0d2244] font-bold text-md md:hidden">Baggavalli Rural Welfare Trust</span>
-            </div>
-            
-            <!-- Desktop Navigation -->
-            <div class="hidden md:flex space-x-8">
-                <a href="#home" class="nav-link cursor-pointer transition-colors duration-200 text-[#0d2244] font-medium hover:text-[#28a745]">Home</a>
-                <a href="#about" class="nav-link cursor-pointer transition-colors duration-200 text-[#0d2244] font-medium hover:text-[#28a745]">About</a>
-                <a href="#mission" class="nav-link cursor-pointer transition-colors duration-200 text-[#0d2245] font-medium hover:text-[#28a745]">Mission</a>
-            </div>
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:bg-[#111111] focus:text-white focus:rounded-[4px] text-sm">
+        Skip to main content
+    </a>
 
-            <!-- Mobile Menu Button -->
-            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-[#0d2244] hover:text-[#28a745] focus:outline-none focus:ring-2 focus:ring-[#28a745]">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                </svg>
-            </button>
-        </nav>
+    <!-- Clean Anthropic-Style Top Navigation -->
+    <header id="site-header" class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-transparent transition-colors duration-200">
+        <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+            <nav class="h-16 sm:h-[76px] flex items-center justify-between gap-6" aria-label="Main navigation">
+                <a href="index.html" class="flex items-center gap-3 min-w-0 group">
+                    <img
+                        src="baggavallitrust.jpg"
+                        alt="Baggavalli Doddasomappa Rural Welfare Trust"
+                        class="h-10 w-10 sm:h-11 sm:w-11 object-contain rounded-full flex-shrink-0"
+                    />
+                    <div class="min-w-0">
+                        <span class="block font-display font-semibold text-[#111111] text-[13.5px] sm:text-[15px] leading-[1.15] tracking-[-0.02em] truncate">
+                            Baggavalli Doddasomappa
+                        </span>
+                        <span class="block text-[11px] sm:text-[12px] font-medium text-[#1e7a44] leading-[1.25] tracking-[0.01em] truncate">
+                            Rural Welfare Trust
+                        </span>
+                    </div>
+                </a>
 
-        <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-200 absolute top-full left-0 w-full opacity-0 pointer-events-none transition-all duration-300 ease-in-out shadow-lg">
-            <div class="px-6 py-4 space-y-4">
-                <div class="flex justify-between items-center mb-4">
-                    <span class="text-[#0d2244] font-bold text-lg">Menu</span>
-                    <button id="mobile-menu-close" class="p-2 rounded-md text-[#0d2244] hover:text-[#28a745] focus:outline-none">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="work.html" class="text-[14px] text-[#4a4a4a] hover:text-[#111111] transition-colors">Our Work</a>
+                    <a href="activities.html" class="text-[14px] text-[#4a4a4a] hover:text-[#111111] transition-colors">Stories</a>
+                    <a href="story.html" class="text-[14px] text-[#4a4a4a] hover:text-[#111111] transition-colors">About</a>
+                    <a href="donate.html" class="ml-1 px-4 py-[7px] rounded-[5px] bg-[#1e7a44] hover:bg-[#166035] text-white text-[13.5px] font-medium transition-colors">
+                        Support Us
+                    </a>
+                </div>
+
+                <div class="flex md:hidden items-center gap-3">
+                    <a href="donate.html" class="px-3 py-1.5 rounded-[5px] bg-[#1e7a44] text-white text-xs font-medium">
+                        Support Us
+                    </a>
+                    <button
+                        id="mobile-menu-button"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="mobile-menu"
+                        aria-label="Toggle menu"
+                        class="p-2 -mr-2 text-[#111111] hover:opacity-70 transition-opacity"
+                    >
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" d="M4 8.5h16M4 15.5h16"/>
                         </svg>
                     </button>
                 </div>
-                <a href="#home" class="mobile-nav-link block text-[#0d2244] font-medium hover:text-[#28a745] transition-colors duration-200 py-2">Home</a>
-                <a href="#about" class="mobile-nav-link block text-[#0d2244] font-medium hover:text-[#28a745] transition-colors duration-200 py-2">About</a>
-                <a href="#mission" class="mobile-nav-link block text-[#0d2244] font-medium hover:text-[#28a745] transition-colors duration-200 py-2">Mission</a>
+            </nav>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-[#ebebeb]">
+            <div class="px-5 py-2 divide-y divide-[#f0f0f0]">
+                <a href="work.html" class="block py-3.5 text-[15px] text-[#111111]">Our Work</a>
+                <a href="activities.html" class="block py-3.5 text-[15px] text-[#111111]">Stories &amp; Activities</a>
+                <a href="story.html" class="block py-3.5 text-[15px] text-[#111111]">About the Trust</a>
+                <a href="donate.html" class="block py-3.5 text-[15px] font-medium text-[#1e7a44]">Support Us &rarr;</a>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="relative pt-24 md:pt-32 min-h-screen flex items-center bg-[#f9f7f4]">
-        <div class="container mx-auto px-6 py-12 md:py-24 grid md:grid-cols-2 gap-12 items-center">
-            <div class="order-1 md:order-1 text-center md:text-left">
-                <h1 class="text-4xl md:text-6xl font-extrabold text-[#0d2244] leading-tight">
-                    Empowering Rural India, One Student at a Time.
-                </h1>
-                <p class="mt-6 text-lg md:text-xl text-[#2c3e50] max-w-xl mx-auto md:mx-0">
-                    The Baggavalli Doddasomappa Rural Welfare Trust is a community-driven initiative dedicated to uplifting rural youth through education and well-being.
-                </p>
-                <div class="mt-8 flex justify-center md:justify-start space-x-4">
-                    <a href="#about" class="nav-link bg-[#0d2244] text-white font-medium py-3 px-8 rounded-full shadow-xl transition-all hover:bg-[#28a745] hover:shadow-2xl">
-                        Learn More
+    <main id="main-content" class="flex-1">
+
+        <!-- =================================================================
+             1. MISSION HERO — TITLE + MISSION STATEMENT + HERO IMAGE / VIDEO
+             ================================================================= -->
+        <section class="pt-12 sm:pt-20 pb-14 sm:pb-20">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div class="grid lg:grid-cols-12 gap-6 lg:gap-12 items-end">
+                    <div class="lg:col-span-8">
+                        <h1 id="mission-hero-headline" class="font-display text-4xl sm:text-5xl lg:text-[4rem] font-medium text-[#111111] leading-[1.05]">
+                            Empowering Baggavalli through education and village well-being.
+                        </h1>
+                    </div>
+                    <div class="lg:col-span-4 lg:pb-1.5">
+                        <p id="mission-hero-subheadline" class="text-sm sm:text-base text-[#4a4a4a] leading-relaxed">
+                            Founded in 1997 in memory of Doddasomappa, our community-driven Trust strengthens Baggavalli’s High School, Primary School, and broader village empowerment through learning, scholarships, and health.
+                        </p>
+                        <div class="mt-5 flex flex-wrap items-center gap-3">
+                            <a href="donate.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-[4px] bg-[#1e7a44] hover:bg-[#166035] text-white text-sm font-medium transition-colors">
+                                Support our work
+                            </a>
+                            <a href="work.html" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-[4px] border border-[#c4c4c4] hover:border-[#111111] text-[#111111] text-sm font-medium transition-colors">
+                                Explore our work <span aria-hidden="true">&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wide Hero Image or Video Frame -->
+                <div class="mt-10 sm:mt-14">
+                    <div id="mission-hero-media" class="aspect-[4/3] sm:aspect-[16/9] lg:aspect-[21/10] rounded-[4px] overflow-hidden bg-[#f6f6f6] border border-[#e2e2e2]">
+                        <img
+                            src="villageclass.jpg"
+                            alt="Students walking along a sunlit village road to school in Baggavalli"
+                            class="w-full h-full object-cover object-center"
+                        />
+                    </div>
+                    <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#666666]">
+                        <span id="mission-hero-caption">Baggavalli, Karnataka &middot; Supporting our High School, Primary School &amp; village community since 1997</span>
+                        <a href="#latest-activities" class="text-[#111111] hover:text-[#1e7a44] font-medium transition-colors">
+                            Latest from Baggavalli &darr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             2. LATEST STORIES & ACTIVITIES (LAST 3) — DIRECTLY BELOW HERO
+             ================================================================= -->
+        <section id="latest-activities" class="py-14 sm:py-20 border-t border-[#e2e2e2]">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div class="flex items-baseline justify-between gap-4">
+                    <h2 class="font-display text-2xl sm:text-3xl font-medium text-[#111111]">
+                        Latest from Baggavalli
+                    </h2>
+                    <a href="activities.html" class="text-sm font-medium text-[#1e7a44] hover:text-[#111111] transition-colors flex-shrink-0">
+                        All stories &amp; activities &rarr;
+                    </a>
+                </div>
+
+                <div id="recent-activities-grid" class="mt-6 border border-[#e2e2e2] rounded-[4px] bg-white grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#e2e2e2] overflow-hidden">
+                    <!-- Populated dynamically with the latest 3 posts (Annual Day is post #1) -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             3. OUR WORK — SIDEWAYS FOCUS AREA CARDS
+             ================================================================= -->
+        <section class="py-14 sm:py-20 border-t border-[#e2e2e2]">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div class="flex items-center justify-between gap-4">
+                    <h2 class="font-display text-2xl sm:text-3xl font-medium text-[#111111]">
+                        Our work
+                    </h2>
+                    <span class="text-xs text-[#666666] lg:hidden">Swipe &rarr;</span>
+                </div>
+
+                <div class="sideways-track mt-6 pb-1">
+                    <a href="work.html#high-school" class="sideways-card group p-6 rounded-[4px] bg-[#f6f6f6] border border-[#e2e2e2] flex flex-col justify-between min-h-[205px]">
+                        <div>
+                            <span class="text-xs font-medium text-[#1e7a44]">Secondary Education</span>
+                            <h3 class="mt-2 font-display text-xl font-medium text-[#111111]">High School</h3>
+                            <p class="mt-2 text-sm text-[#4a4a4a] leading-relaxed">
+                                Modern classrooms, science labs, libraries, experiential learning, and merit scholarships at Government High School, Baggavalli.
+                            </p>
+                        </div>
+                        <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-[#111111] group-hover:text-[#1e7a44] transition-colors">
+                            Learn more <span aria-hidden="true">&rarr;</span>
+                        </span>
+                    </a>
+
+                    <a href="work.html#primary-school" class="sideways-card group p-6 rounded-[4px] bg-[#f6f6f6] border border-[#e2e2e2] flex flex-col justify-between min-h-[205px]">
+                        <div>
+                            <span class="text-xs font-medium text-[#1e7a44]">Foundational Education</span>
+                            <h3 class="mt-2 font-display text-xl font-medium text-[#111111]">Primary School</h3>
+                            <p class="mt-2 text-sm text-[#4a4a4a] leading-relaxed">
+                                Building strong early foundations in Baggavalli through safe classrooms, learning supplies, reading support, and student care.
+                            </p>
+                        </div>
+                        <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-[#111111] group-hover:text-[#1e7a44] transition-colors">
+                            Learn more <span aria-hidden="true">&rarr;</span>
+                        </span>
+                    </a>
+
+                    <a href="work.html#village-empowerment" class="sideways-card group p-6 rounded-[4px] bg-[#f6f6f6] border border-[#e2e2e2] flex flex-col justify-between min-h-[205px]">
+                        <div>
+                            <span class="text-xs font-medium text-[#1e7a44]">Community Well-Being</span>
+                            <h3 class="mt-2 font-display text-xl font-medium text-[#111111]">Village Empowerment</h3>
+                            <p class="mt-2 text-sm text-[#4a4a4a] leading-relaxed">
+                                Village cleanliness drives, sanitation, medical camps, hygiene awareness, and community-led rural upliftment.
+                            </p>
+                        </div>
+                        <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-[#111111] group-hover:text-[#1e7a44] transition-colors">
+                            Learn more <span aria-hidden="true">&rarr;</span>
+                        </span>
+                    </a>
+
+                    <a href="donate.html" class="sideways-card group p-6 rounded-[4px] bg-[#f6f6f6] border border-[#e2e2e2] flex flex-col justify-between min-h-[205px]">
+                        <div>
+                            <span class="text-xs font-medium text-[#1e7a44]">Get Involved</span>
+                            <h3 class="mt-2 font-display text-xl font-medium text-[#111111]">Support Our Work</h3>
+                            <p class="mt-2 text-sm text-[#4a4a4a] leading-relaxed">
+                                Partner with our trustees to fund scholarships, school equipment, medical camps, or village cleanliness drives.
+                            </p>
+                        </div>
+                        <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-[#111111] group-hover:text-[#1e7a44] transition-colors">
+                            Contact to donate <span aria-hidden="true">&rarr;</span>
+                        </span>
                     </a>
                 </div>
             </div>
-            <div class="order-2 md:order-2">
-                <img
-                    src="villageclass.jpg"
-                    alt="Students in a rural classroom"
-                    class="w-full h-auto object-cover rounded-lg shadow-2xl transform hover:scale-105 transition-transform duration-300"
-                />
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="py-16 md:py-24 bg-white">
-        <div class="container mx-auto px-6 max-w-4xl text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-[#0d2244]">
-                About the Trust
-            </h2>
-            <div class="mt-8 text-lg text-[#2c3e50] space-y-6">
-                <p>
-                    The Baggavalli Doddasomappa Rural Welfare Trust is a community-driven initiative committed to transforming the lives of rural youth through the power of education and well-being. Named in honour of a respected elder whose life was rooted in service and simplicity, the Trust draws inspiration from his values of compassion, integrity, and dedication to the upliftment of society.
-                </p>
-                <p>
-                    At the heart of the Trust’s mission is the improvement of quality education in the local government high school. The Trust is actively working to upgrade the infrastructure of the school, ensuring that classrooms are safe, well-equipped, and conducive to learning. From modern classrooms to science labs and libraries, the focus is on creating an environment where students can dream big and learn with dignity.
-                </p>
+        <!-- =================================================================
+             4. IMPACT AT A GLANCE (KEY NUMBERS)
+             ================================================================= -->
+        <section class="py-12 sm:py-14 border-t border-[#e2e2e2] bg-[#f6f6f6]/60">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div id="impact-stats-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x lg:divide-[#e2e2e2]">
+                    <!-- Populated dynamically from data/site.json -->
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Mission Section (What We Do) -->
-    <section id="mission" class="py-16 md:py-24 bg-[#0d2244] text-white">
-        <div class="container mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-bold text-center text-white">
-                Our Mission in Action
-            </h2>
-            <p class="text-center mt-4 text-xl text-gray-300">
-                Paving the way for a healthier, better-educated, and more empowered rural future.
-            </p>
-            <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-                <!-- Mission Item 1 -->
-                <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm transition-all hover:bg-white/20 hover:shadow-2xl">
-                    <div class="bg-[#28a745] p-3 rounded-full inline-block">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white lucide lucide-briefcase"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        <!-- =================================================================
+             5. ABOUT THE TRUST, LOCATION MAP & TIMELINE SNAPSHOT
+             ================================================================= -->
+        <section class="py-12 sm:py-16 border-t border-[#e2e2e2]">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                    <!-- Left: Borderless Integrated Karnataka Map Illustration -->
+                    <div class="lg:col-span-4">
+                        <div class="max-w-[330px] mx-auto lg:mx-0">
+                            <img
+                                src="assets/images/baggavalli-karnataka-map.svg"
+                                alt="Vector map of Karnataka showing Baggavalli in Chikkamagaluru District near Chikkamagaluru, Shivamogga, and Davanagere"
+                                loading="lazy"
+                                class="w-full h-auto object-contain"
+                            />
+                            <div class="mt-2 flex items-center justify-between gap-2 text-[11px] text-[#666666]">
+                                <span>~260 km NW of Bengaluru &middot; Chikkamagaluru Dist.</span>
+                                <a
+                                    href="https://maps.google.com/?q=13.6939,75.9739"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="font-medium text-[#1e7a44] hover:text-[#111111] transition-colors flex-shrink-0"
+                                >
+                                    Maps &#8599;
+                                </a>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-xl font-bold mt-4">Upgrading School Infrastructure</h3>
-                    <p class="mt-2 text-gray-200">The Trust is actively working to upgrade the infrastructure of the local government high school, ensuring that classrooms are safe, well-equipped, and conducive to learning. From modern classrooms to science labs and libraries, the focus is on creating an environment where students can dream big and learn with dignity.</p>
-                </div>
-                <!-- Mission Item 2 -->
-                <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm transition-all hover:bg-white/20 hover:shadow-2xl">
-                    <div class="bg-[#28a745] p-3 rounded-full inline-block">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white lucide lucide-book-open"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                    </div>
-                    <h3 class="text-xl font-bold mt-4">Promoting Experiential Learning</h3>
-                    <p class="mt-2 text-gray-200">Recognizing that learning must go beyond textbooks, the Trust is introducing experiential learning methods—including hands-on science experiments, project-based learning, skill development workshops, and digital literacy initiatives—to spark curiosity and prepare students for real-world challenges.</p>
-                </div>
-                <!-- Mission Item 3 -->
-                <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm transition-all hover:bg-white/20 hover:shadow-2xl">
-                    <div class="bg-[#28a745] p-3 rounded-full inline-block">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white lucide lucide-graduation-cap"><path d="M21.43 14.57c-2.48.51-4.99.78-7.5.78-2.51 0-5.02-.27-7.5-.78"/><path d="M12 2v10l-9.5 5.5a1 1 0 0 0-.5 1.5l10 5.5 10-5.5a1 1 0 0 0-.5-1.5L12 12V2z"/></svg>
-                    </div>
-                    <h3 class="text-xl font-bold mt-4">Scholarships and Financial Aid</h3>
-                    <p class="mt-2 text-gray-200">To support meritorious and economically disadvantaged students, the Trust offers scholarships and financial aid, ensuring that no child is forced to drop out due to lack of resources.</p>
-                </div>
-                <!-- Mission Item 4 -->
-                <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm transition-all hover:bg-white/20 hover:shadow-2xl">
-                    <div class="bg-[#28a745] p-3 rounded-full inline-block">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white lucide lucide-heart"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.87 0-3.15 1.7-3.5 3.5L12 8l-1-1.5c-.35-1.8-1.63-3.5-3.5-3.5A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-                    </div>
-                    <h3 class="text-xl font-bold mt-4">Health and Hygiene Initiatives</h3>
-                    <p class="mt-2 text-gray-200">Beyond education, the Trust also works to improve the health and hygiene standards in the village, especially among schoolchildren. It supports initiatives related to clean drinking water, sanitation facilities, health camps, and awareness drives on nutrition and hygiene.</p>
-                </div>
-                <!-- Mission Item 5 -->
-                <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm transition-all hover:bg-white/20 hover:shadow-2xl">
-                    <div class="bg-[#28a745] p-3 rounded-full inline-block">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white lucide lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <h3 class="text-xl font-bold mt-4">Community Engagement</h3>
-                    <p class="mt-2 text-gray-200">Through sustained community engagement and a strong sense of purpose, the Baggavalli Doddasomappa Rural Welfare Trust is paving the way for a healthier, better-educated, and more empowered rural future.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Footer Section -->
-    <footer class="bg-white py-12 md:py-16">
-        <div class="container mx-auto px-6 text-center">
-            <div class="flex justify-center mb-6">
-                <img src="baggavallitrust.jpg" alt="Baggavalli Doddasomappa Rural Welfare Trust Logo" class="h-20 w-20 md:h-24 md:w-24 object-contain rounded-full shadow-lg border-4 border-white" />
+                    <!-- Right: Inspirational Context, Story Summary & Compact Timeline -->
+                    <div class="lg:col-span-8">
+                        <p class="text-xs font-medium text-[#1e7a44]">About the Trust &middot; 260 km from Bengaluru</p>
+                        <h2 class="mt-1.5 font-display text-2xl sm:text-3xl font-medium text-[#111111] leading-tight">
+                            Far from the city, never far from ambition
+                        </h2>
+                        <p class="mt-3 text-sm sm:text-base text-[#4a4a4a] leading-relaxed">
+                            Roughly <span class="text-[#111111] font-medium">260 km northwest of Bengaluru</span>—nestled in the foothills of Chikkamagaluru district between Shivamogga and Davanagere—Baggavalli’s classrooms hold the same curiosity and promise as India’s biggest cities. Founded in 1997 by <span class="text-[#111111] font-medium">Mr. B.S. Somashekar</span> in memory of <span class="text-[#111111] font-medium">Doddasomappa</span> and carried forward by <span class="text-[#111111] font-medium">Lt Gen B.S. Raju (Retd.)</span>, our Trust works across two generations to ensure a child’s postcode never limits their future.
+                        </p>
+
+                        <!-- Compact 3-Stop Hairline Timeline -->
+                        <div class="mt-6 border border-[#e2e2e2] rounded-[4px] bg-white grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[#e2e2e2]">
+                            <div class="p-3.5 sm:p-4">
+                                <span class="text-[11px] font-mono text-[#666666]">In Memoriam</span>
+                                <p class="mt-1 font-display text-sm font-medium text-[#111111]">Doddasomappa</p>
+                                <p class="mt-0.5 text-xs text-[#4a4a4a] leading-snug">Values of service, compassion &amp; simplicity</p>
+                            </div>
+                            <div class="p-3.5 sm:p-4">
+                                <span class="text-[11px] font-mono text-[#1e7a44]">1997 – 2005 &middot; 1st Gen</span>
+                                <p class="mt-1 font-display text-sm font-medium text-[#111111]">Mr. B.S. Somashekar</p>
+                                <p class="mt-0.5 text-xs text-[#4a4a4a] leading-snug">Founded the Trust to uplift Baggavalli’s youth</p>
+                            </div>
+                            <div class="p-3.5 sm:p-4">
+                                <span class="text-[11px] font-mono text-[#1e7a44]">2005 – Present &middot; 2nd Gen</span>
+                                <p class="mt-1 font-display text-sm font-medium text-[#111111]">Lt Gen B.S. Raju (Retd.)</p>
+                                <p class="mt-0.5 text-xs text-[#4a4a4a] leading-snug">Settled in Baggavalli, accelerating development</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-5">
+                            <a href="story.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-[#111111] hover:text-[#1e7a44] transition-colors">
+                                Read the full story &amp; heritage <span aria-hidden="true">&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <p class="text-lg text-[#2c3e50] font-medium">Baggavalli Doddasomappa Rural Welfare Trust</p>
-            <p class="mt-2 text-sm text-gray-500">
-                Inspiring change through education and community development.
-            </p>
-            <div class="mt-6 flex justify-center space-x-6 text-gray-400">
-                <a href="#" aria-label="Facebook" class="hover:text-[#28a745] transition-colors"><svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg></a>
-                <a href="#" aria-label="Twitter" class="hover:text-[#28a745] transition-colors"><svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg></a>
-                <a href="#" aria-label="Instagram" class="hover:text-[#28a745] transition-colors"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-6 h-6" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path></svg></a>
+        </section>
+
+        <!-- =================================================================
+             5. INSTAGRAM COMMUNITY WALL (EMBED-READY)
+             ================================================================= -->
+        <section class="py-14 sm:py-20 border-t border-[#e2e2e2] bg-[#f6f6f6]/50">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div>
+                        <div class="inline-flex items-center gap-2 text-xs font-medium text-[#4a4a4a]">
+                            <svg class="w-4 h-4 text-[#1e7a44]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            <span id="ig-handle">@baggavallitrust</span>
+                        </div>
+                        <h2 class="mt-2 font-display text-2xl sm:text-3xl font-medium text-[#111111]">
+                            Moments from Baggavalli
+                        </h2>
+                    </div>
+
+                    <a
+                        id="ig-follow-link"
+                        href="activities.html"
+                        class="inline-flex items-center gap-1.5 text-sm font-medium text-[#1e7a44] hover:text-[#111111] transition-colors"
+                    >
+                        <span id="ig-follow-label">View photo archive</span> &rarr;
+                    </a>
+                </div>
+
+                <div id="instagram-feed-container" class="mt-6">
+                    <!-- Populated dynamically: live Instagram embed or 4-square hairline photo strip -->
+                </div>
             </div>
-            <div class="mt-6 border-t border-gray-200 pt-6">
-                <p class="text-sm text-gray-500">
-                    © 2025 Baggavalli Doddasomappa Rural Welfare Trust. All rights reserved.
-                </p>
+        </section>
+
+        <!-- =================================================================
+             6. VOICES FROM BAGGAVALLI
+             ================================================================= -->
+        <section class="py-14 sm:py-20 border-t border-[#e2e2e2]">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div class="flex items-baseline justify-between gap-4">
+                    <h2 class="font-display text-2xl sm:text-3xl font-medium text-[#111111]">
+                        Voices from Baggavalli
+                    </h2>
+                    <a href="story.html" class="text-sm font-medium text-[#1e7a44] hover:text-[#111111] transition-colors flex-shrink-0">
+                        About the Trust &rarr;
+                    </a>
+                </div>
+                <div id="voices-grid" class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Populated dynamically from data/site.json -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             7. DONORS, PARTNERS & WELL-WISHERS
+             ================================================================= -->
+        <section id="supporters-section" class="py-14 sm:py-16 border-t border-[#e2e2e2] bg-[#f6f6f6]/50">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div class="max-w-2xl">
+                        <p class="text-xs font-medium text-[#1e7a44]">With Gratitude</p>
+                        <h2 id="supporters-heading" class="mt-1.5 font-display text-2xl sm:text-3xl font-medium text-[#111111]">
+                            Donors, Partners &amp; Well-Wishers
+                        </h2>
+                        <p id="supporters-intro" class="mt-2 text-sm text-[#4a4a4a] leading-relaxed"></p>
+                    </div>
+                    <a href="donate.html" class="text-sm font-medium text-[#1e7a44] hover:text-[#111111] transition-colors flex-shrink-0">
+                        Become a supporter &rarr;
+                    </a>
+                </div>
+
+                <div id="supporters-grid" class="mt-7 border border-[#e2e2e2] rounded-[4px] bg-white grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#e2e2e2]">
+                    <!-- Populated dynamically from data/site.json -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             6. MINIMAL CHARCOAL CLOSING CTA BAND
+             ================================================================= -->
+        <section class="bg-[#111111] text-[#ffffff] py-16 sm:py-20">
+            <div class="max-w-[1200px] mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div class="max-w-xl">
+                    <h2 class="font-display text-2xl sm:text-3xl font-medium text-white leading-tight">
+                        Help us build a healthier, better-educated rural future in Baggavalli.
+                    </h2>
+                    <p class="mt-2.5 text-sm sm:text-base text-[#b0b0b0]">
+                        Connect with our trustees to contribute toward scholarships, school labs, medical camps, village cleanliness, or student activities.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-3 flex-shrink-0">
+                    <a href="donate.html" class="px-5 py-3 rounded-[4px] bg-[#1e7a44] hover:bg-[#166035] text-white text-sm font-medium transition-colors">
+                        Contact to donate &rarr;
+                    </a>
+                    <a href="story.html" class="px-5 py-3 rounded-[4px] border border-white/20 hover:border-white/40 text-white text-sm font-medium transition-colors">
+                        Our story
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =================================================================
+         MINIMAL FOOTER
+         ================================================================= -->
+    <footer class="bg-[#111111] text-[#b0b0b0] border-t border-white/10">
+        <div class="max-w-[1200px] mx-auto px-5 sm:px-8 py-12">
+            <div class="grid sm:grid-cols-2 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+                <div class="md:col-span-5">
+                    <p class="font-display font-medium text-white text-sm">Baggavalli Doddasomappa Rural Welfare Trust</p>
+                    <p class="mt-2 text-xs text-[#a3a3a3] leading-relaxed max-w-sm">
+                        Serving Government High School, Baggavalli since 1997 through infrastructure, experiential learning, scholarships, and village health.
+                    </p>
+                    <div id="footer-social" class="mt-4 flex items-center gap-2"></div>
+                </div>
+
+                <div class="md:col-span-3">
+                    <p class="text-xs font-medium text-white mb-3">Foundation</p>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="work.html" class="hover:text-white transition-colors">Our Work</a></li>
+                        <li><a href="activities.html" class="hover:text-white transition-colors">Stories &amp; Activities</a></li>
+                        <li><a href="story.html" class="hover:text-white transition-colors">About the Trust</a></li>
+                        <li><a href="donate.html" class="hover:text-white transition-colors">Support Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4">
+                    <p class="text-xs font-medium text-white mb-3">Location &amp; Contact</p>
+                    <p class="text-xs text-[#a3a3a3] leading-relaxed">
+                        Baggavalli Village, Tarikere Taluk, Chikkamagaluru District, Karnataka, India.
+                    </p>
+                    <a href="donate.html" class="mt-3 inline-flex items-center gap-2 text-xs font-medium text-[#4ea870] hover:text-white transition-colors">
+                        Contact to support our work &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#666666]">
+                <p>&copy; <span id="footer-year">2026</span> Baggavalli Doddasomappa Rural Welfare Trust.</p>
+                <p>baggavallitrust.org</p>
             </div>
         </div>
     </footer>
 
-    <!-- A small script to handle smooth scrolling -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const navLinks = document.querySelectorAll('a[href^="#"]');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const mobileMenuButton = document.getElementById('mobile-menu-button');
+    <!-- =================================================================
+         ACTIVITY STORY & PHOTO GALLERY MODAL
+         ================================================================= -->
+    <div
+        id="activity-modal"
+        class="modal-backdrop fixed inset-0 z-[80] bg-[#111111]/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-labelledby="modal-title"
+    >
+        <div class="modal-panel relative w-full max-w-4xl max-h-[92vh] bg-[#ffffff] rounded-[4px] border border-[#e2e2e2] overflow-hidden flex flex-col">
+            <div class="flex items-center justify-between gap-4 px-5 sm:px-7 py-3.5 border-b border-[#e2e2e2] bg-[#ffffff]">
+                <div class="flex items-center gap-2 text-xs font-medium">
+                    <span id="modal-category" class="text-[#1e7a44]">Celebrations</span>
+                    <span class="text-[#c4c4c4]">&middot;</span>
+                    <span id="modal-date" class="text-[#4a4a4a]">12 Dec 2026</span>
+                </div>
+                <button
+                    id="activity-modal-close"
+                    type="button"
+                    aria-label="Close activity story"
+                    class="p-1.5 rounded-[4px] bg-[#f6f6f6] hover:bg-[#e5e5e5] text-[#111111] transition-colors cursor-pointer"
+                >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
 
-            navLinks.forEach(link => {
-                link.addEventListener('click', function(e) {
-                    // Prevent the default anchor link behavior
-                    e.preventDefault();
-                    
-                    const targetId = this.getAttribute('href').substring(1);
-                    const targetElement = document.getElementById(targetId);
+            <div id="activity-modal-scroll" class="overflow-y-auto flex-1 bg-white">
+                <div class="relative bg-[#111111] max-h-[420px] overflow-hidden cursor-zoom-in group">
+                    <img id="modal-cover-img" src="" alt="" class="w-full h-full max-h-[420px] object-cover group-hover:scale-[1.015] transition-transform duration-500" />
+                    <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-[4px] bg-[#111111]/80 text-white text-xs font-medium">
+                        Click to zoom
+                    </span>
+                </div>
 
-                    if (targetElement) {
-                        targetElement.scrollIntoView({
-                            behavior: 'smooth'
-                        });
-                    }
+                <div class="p-6 sm:p-10">
+                    <h2 id="modal-title" class="font-display text-2xl sm:text-3xl font-medium text-[#111111] leading-tight"></h2>
 
-                    // Close mobile menu if it's open
-                    if (mobileMenu && mobileMenu.classList.contains('opacity-100')) {
-                        mobileMenu.classList.remove('opacity-100', 'pointer-events-auto');
-                        mobileMenu.classList.add('opacity-0', 'pointer-events-none');
-                    }
-                });
-            });
+                    <div class="mt-4 pb-5 border-b border-[#e2e2e2] flex flex-wrap items-center justify-between gap-4">
+                        <div class="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm text-[#4a4a4a]">
+                            <span id="modal-location"></span>
+                            <span id="modal-highlight-badge" class="hidden px-2 py-0.5 rounded-[3px] bg-[#f6f6f6] text-[#111111] font-medium text-xs"></span>
+                        </div>
 
-            // Mobile menu functionality
-            if (mobileMenuButton && mobileMenu) {
-                mobileMenuButton.addEventListener('click', () => {
-                    const isOpen = mobileMenu.classList.contains('opacity-100');
-                    
-                    if (isOpen) {
-                        mobileMenu.classList.remove('opacity-100', 'pointer-events-auto');
-                        mobileMenu.classList.add('opacity-0', 'pointer-events-none');
-                    } else {
-                        mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
-                        mobileMenu.classList.add('opacity-100', 'pointer-events-auto');
-                    }
-                });
-            }
+                        <div class="flex items-center gap-2">
+                            <a
+                                id="modal-share-whatsapp"
+                                href="#"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="px-3 py-1.5 rounded-[4px] bg-[#edf4ef] hover:bg-[#dfeee4] text-[#166035] text-xs font-medium transition-colors"
+                            >
+                                Share on WhatsApp
+                            </a>
+                            <button
+                                id="modal-copy-link"
+                                type="button"
+                                class="px-3 py-1.5 rounded-[4px] bg-[#f6f6f6] hover:bg-[#e5e5e5] text-[#111111] text-xs font-medium transition-colors cursor-pointer"
+                            >
+                                Copy link
+                            </button>
+                        </div>
+                    </div>
 
-            // Mobile menu close button
-            const mobileMenuClose = document.getElementById('mobile-menu-close');
-            if (mobileMenuClose && mobileMenu) {
-                mobileMenuClose.addEventListener('click', () => {
-                    mobileMenu.classList.remove('opacity-100', 'pointer-events-auto');
-                    mobileMenu.classList.add('opacity-0', 'pointer-events-none');
-                });
-            }
-        });
-    </script>
+                    <div id="modal-highlights-wrap" class="hidden mt-6 p-5 rounded-[4px] bg-[#ffffff] border border-[#e2e2e2]">
+                        <h3 class="text-xs font-semibold uppercase tracking-[0.06em] text-[#1e7a44] mb-3">Event highlights</h3>
+                        <ul id="modal-highlights-list" class="space-y-2"></ul>
+                    </div>
 
+                    <div id="modal-story" class="story-prose mt-6 text-base"></div>
+
+                    <div id="modal-gallery-wrap" class="hidden mt-10 pt-8 border-t border-[#e2e2e2]">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="font-display text-xl font-medium text-[#111111]">Photo gallery</h3>
+                            <span class="text-xs text-[#666666]">Click any photo for fullscreen</span>
+                        </div>
+                        <div id="modal-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+                    </div>
+
+                    <div class="mt-10 p-6 rounded-[4px] bg-[#111111] text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <p class="font-display text-lg font-medium">Support our next school initiative</p>
+                            <p class="text-sm text-[#b0b0b0] mt-0.5">Help fund student workshops, scholarships, and celebrations in Baggavalli.</p>
+                        </div>
+                        <a
+                            id="modal-support-btn"
+                            href="donate.html"
+                            class="px-4 py-2.5 rounded-[4px] bg-[#1e7a44] hover:bg-[#166035] text-white text-sm font-medium flex-shrink-0 transition-colors text-center"
+                        >
+                            Contact to donate &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+         FULLSCREEN PHOTO LIGHTBOX
+         ================================================================= -->
+    <div
+        id="lightbox-modal"
+        class="modal-backdrop fixed inset-0 z-[95] bg-[#111111]/95 flex flex-col items-center justify-center p-4 sm:p-8"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-label="Photo lightbox"
+    >
+        <div class="absolute top-4 left-4 right-4 flex items-center justify-between text-white">
+            <span id="lightbox-counter" class="text-sm font-medium text-white/75">1 / 1</span>
+            <button id="lightbox-close" type="button" aria-label="Close fullscreen photo" class="p-2 rounded-[4px] bg-white/10 hover:bg-white/20 text-white cursor-pointer">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+        </div>
+
+        <button id="lightbox-prev" type="button" aria-label="Previous photo" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 rounded-[4px] bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+
+        <div class="max-w-5xl max-h-[82vh] flex flex-col items-center">
+            <img id="lightbox-img" src="" alt="" class="max-h-[72vh] max-w-full object-contain rounded-[4px]" />
+            <p id="lightbox-caption" class="mt-4 text-center text-sm text-white/85 max-w-2xl"></p>
+        </div>
+
+        <button id="lightbox-next" type="button" aria-label="Next photo" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 rounded-[4px] bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+    </div>
+
+    <div
+        id="toast"
+        role="status"
+        aria-live="polite"
+        class="fixed bottom-5 right-5 z-[100] px-4 py-2.5 rounded-[4px] bg-[#111111] text-white text-sm font-medium border border-white/15 opacity-0 translate-y-4 pointer-events-none"
+    >
+        <span id="toast-text">Copied</span>
+    </div>
+
+    <script src="js/markdown.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
-

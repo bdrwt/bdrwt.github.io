@@ -3,11 +3,9 @@
   "shortName": "Baggavalli Rural Welfare Trust",
   "tagline": "Committed to transforming the lives of rural youth through education, experiential learning, and community well-being.",
   "hero": {
-    "headline": "Empowering Baggavalli through education and village well-being.",
+    "headline": "Empowering rural Karnataka through education and village well-being.",
     "subheadline": "Founded in 1997 in memory of Doddasomappa, our community-driven Trust strengthens Baggavalli’s High School, Primary School, and broader village empowerment through learning, scholarships, and health.",
-    "image": "villageclass.jpg",
-    "imageAlt": "Students walking along a sunlit village road to school in Baggavalli",
-    "videoUrl": "",
+    "imageAlt": "Students walking along a sunlit village road",
     "caption": "Baggavalli, Karnataka · Supporting our High School, Primary School & village community since 1997"
   },
   "schoolName": "Government High School, Baggavalli",
@@ -17,12 +15,11 @@
     "phoneDisplay": "+91 98XXX XXXXX",
     "phoneRaw": "+919800000000",
     "whatsappNumber": "919800000000",
-    "officeHours": "Mon – Sat · 9:30 AM – 5:30 PM IST",
-    "formEndpoint": ""
+    "officeHours": "Mon – Sat · 9:30 AM – 5:30 PM IST"
   },
   "transparency": {
     "registrationNote": "Founded in 1997 · Two-generation rural welfare trust serving Baggavalli",
-    "taxBenefitNote": "Official trust receipts provided for all contributions — reach out for 80G details",
+    "taxBenefitNote": "Official trust receipts provided for all contributions",
     "directImpactNote": "Stewarded on the ground in Baggavalli alongside teachers, parents, and village elders so resources reach students directly."
   },
   "impactStats": [
@@ -51,19 +48,16 @@
     {
       "name": "Lt Gen B.S. Raju (Retd.)",
       "role": "Trustee · 2nd Generation",
-      "photo": "",
       "bio": "Son of Founder Mr. B.S. Somashekar. Now settled in Baggavalli, leading on-the-ground development across the High School, Primary School, and village empowerment."
     },
     {
       "name": "Local School Coordinator (Placeholder)",
       "role": "Education Liaison · Baggavalli",
-      "photo": "",
       "bio": "Coordinating day-to-day school programs, teacher partnerships, and student support across Baggavalli."
     },
     {
       "name": "Village Welfare Representative (Placeholder)",
       "role": "Community Advisor · Baggavalli",
-      "photo": "",
       "bio": "Placeholder advisor profile representing village elders and parents who guide cleanliness drives, medical camps, and community priorities."
     }
   ],
@@ -71,20 +65,17 @@
     {
       "quote": "Seeing our children perform with confidence on Annual Day and conduct real science experiments in class reminds the entire village why our schools matter so deeply.",
       "author": "Smt. Kavitha R. (Sample)",
-      "role": "Science Faculty · Government High School",
-      "photo": ""
+      "role": "Science Faculty · Government High School"
     },
     {
       "quote": "Many of us who walked through the portals of Baggavalli High School with the Trust’s encouragement went on to higher studies and careers we never imagined possible.",
       "author": "Rakesh M. (Sample)",
-      "role": "Alumnus, Class of 2012 · High School",
-      "photo": ""
+      "role": "Alumnus, Class of 2012 · High School"
     },
     {
       "quote": "Regular medical camps, village cleanliness drives, and timely notebooks mean our younger children at the primary school can focus on learning with dignity every day.",
       "author": "Smt. Manjula S. (Sample)",
-      "role": "Parent · Baggavalli Primary School",
-      "photo": ""
+      "role": "Parent · Baggavalli Primary School"
     }
   ],
   "supporters": {
@@ -95,26 +86,20 @@
       {
         "name": "Doddasomappa Family Endowment",
         "type": "Founding Patron",
-        "logo": "assets/images/placeholders/partner-endowment.svg",
-        "url": ""
+        "logo": "/assets/images/placeholders/partner-endowment.svg"
       },
       {
         "name": "Baggavalli Alumni Association",
         "type": "Alumni Well-Wishers (Sample)",
-        "logo": "assets/images/placeholders/partner-alumni.svg",
-        "url": ""
+        "logo": "/assets/images/placeholders/partner-alumni.svg"
       },
       {
         "name": "Volunteer Medical & STEM Mentors",
-        "type": "Program Partners (Sample)",
-        "logo": "",
-        "url": ""
+        "type": "Program Partners (Sample)"
       },
       {
         "name": "Friends of Baggavalli",
-        "type": "Community Donors (Sample)",
-        "logo": "",
-        "url": ""
+        "type": "Community Donors (Sample)"
       }
     ]
   },
@@ -152,13 +137,6 @@
     "upiId": "bdrwt@upi"
   },
   "instagram": {
-    "handle": "@baggavallitrust",
-    "profileUrl": "",
-    "embedUrl": ""
-  },
-  "social": {
-    "facebook": "",
-    "instagram": "",
-    "youtube": ""
+    "handle": "@baggavallitrust"
   }
 }

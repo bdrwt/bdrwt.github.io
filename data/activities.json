@@ -9,7 +9,7 @@
       "featured": true,
       "location": "Government High School Courtyard, Baggavalli",
       "highlightBadge": "250+ Students, Parents & Elders",
-      "coverImage": "assets/images/activities/annual-day-hero.jpg",
+      "coverImage": "/assets/images/activities/annual-day-hero.jpg",
       "coverAlt": "Students performing traditional Karnataka folk dance under marigold garlands during the Annual Day function in Baggavalli",
       "summary": "Our school courtyard came alive with marigold garlands, folk performances, and proud applause as students, parents, teachers, and village elders gathered to celebrate a remarkable academic year.",
       "story": "The Baggavalli Government High School courtyard was transformed into a vibrant stage of colour, music, and pride for this year’s Annual Day Function, organized jointly by the school faculty and the Baggavalli Doddasomappa Rural Welfare Trust.\n\nOver 250 students, parents, alumni, and village elders came together under the shade of the courtyard trees to celebrate the hard work and creativity of our young learners. Students took the stage with confidence—presenting traditional Karnataka folk dances, thought-provoking skits on rural education and environmental stewardship, and musical recitals.\n\n### Honouring Academic Excellence & Effort\n\nA highlight of the afternoon was the annual prize and scholarship distribution ceremony. Trustees and respected village elders felicitated top performers across classes, as well as students recognized for 100% attendance, science project excellence, and sportsmanship.\n\n> \"Seeing our children perform with such confidence in front of the entire village reminds us why investing in our local school matters so deeply.\"\n\n### Looking Ahead Together\n\nThe celebration concluded with refreshments shared across the community and an open conversation with parents on upcoming Trust initiatives for the new term—including expanded hands-on science workshops and library additions.",
@@ -21,19 +21,19 @@
       ],
       "gallery": [
         {
-          "photo": "assets/images/activities/annual-day-hero.jpg",
+          "photo": "/assets/images/activities/annual-day-hero.jpg",
           "caption": "Students performing a vibrant folk dance on the marigold-adorned courtyard stage."
         },
         {
-          "photo": "assets/images/activities/annual-day-prizes.jpg",
+          "photo": "/assets/images/activities/annual-day-prizes.jpg",
           "caption": "Felicitating students for academic excellence and dedication during the prize distribution ceremony."
         },
         {
-          "photo": "assets/images/activities/science-workshop.jpg",
+          "photo": "/assets/images/activities/science-workshop.jpg",
           "caption": "Students showcasing hands-on science models prepared ahead of the Annual Day exhibition."
         },
         {
-          "photo": "villageclass.jpg",
+          "photo": "/assets/images/villageclass.jpg",
           "caption": "Students walking to school in Baggavalli — every celebration builds confidence for their future."
         }
       ]
@@ -47,7 +47,7 @@
       "featured": true,
       "location": "Science Room, Government High School, Baggavalli",
       "highlightBadge": "85 High School Students",
-      "coverImage": "assets/images/activities/science-workshop.jpg",
+      "coverImage": "/assets/images/activities/science-workshop.jpg",
       "coverAlt": "Rural high school students conducting hands-on science experiments with microscopes and circuit kits",
       "summary": "Students stepped beyond textbooks to build simple solar circuits, inspect plant cells under microscopes, and run hands-on chemistry experiments during a full-day experiential learning workshop.",
       "story": "True learning happens when students can touch, test, and question the concepts they read in textbooks. As part of our Experiential Learning pillar, the Trust hosted an interactive Science & STEM Discovery Workshop for high school students in Baggavalli.\n\nWorking in small collaborative teams, 85 students rotated across three hands-on lab stations—optics and microscopy, basic renewable energy circuits, and everyday chemistry.\n\n### Building Confidence Through Inquiry\n\nInstead of memorizing formulas, students predicted outcomes, recorded observations, and explained their findings to classmates. Teachers noted an immediate jump in participation, especially among quieter students who thrived during group experiments.\n\nThe new lab kits introduced during the session remain permanently at the school so science teachers can integrate weekly practical demonstrations into the regular timetable.",
@@ -58,11 +58,11 @@
       ],
       "gallery": [
         {
-          "photo": "assets/images/activities/science-workshop.jpg",
+          "photo": "/assets/images/activities/science-workshop.jpg",
           "caption": "Students exploring microscopy and simple electrical circuits together in the sunlit classroom."
         },
         {
-          "photo": "villageclass.jpg",
+          "photo": "/assets/images/villageclass.jpg",
           "caption": "Inspiring curiosity and joy in everyday learning for Baggavalli's students."
         }
       ]
@@ -76,7 +76,7 @@
       "featured": true,
       "location": "Baggavalli School Grounds & Village",
       "highlightBadge": "180+ Students & Villagers Screened",
-      "coverImage": "assets/images/activities/health-hygiene-camp.jpg",
+      "coverImage": "/assets/images/activities/health-hygiene-camp.jpg",
       "coverAlt": "Visiting doctor conducting a friendly student health checkup under trees in the Baggavalli schoolyard",
       "summary": "Visiting medical volunteers conducted general health and vision checkups for students and villagers, paired with a community-wide cleanliness and hygiene awareness drive.",
       "story": "Healthy children learn better and a clean village uplifts every family. With the support of volunteer doctors and local health workers, the Baggavalli Doddasomappa Rural Welfare Trust organized an annual preventive medical camp and cleanliness drive in Baggavalli.\n\nStudents and residents received general wellness assessments, dental screenings, and vision checks, with follow-up guidance shared directly with families wherever needed.\n\n### Sustaining Cleanliness & Everyday Hygiene\n\nAlongside the medical checkups, trustees, students, and villagers came together for a campus and village cleanliness drive—paired with an engaging awareness session on sanitation, nutrition, and everyday hygiene habits.",
@@ -87,7 +87,7 @@
       ],
       "gallery": [
         {
-          "photo": "assets/images/activities/health-hygiene-camp.jpg",
+          "photo": "/assets/images/activities/health-hygiene-camp.jpg",
           "caption": "Friendly one-on-one health checkups held outdoors under the shade trees of the schoolyard."
         }
       ]
@@ -101,7 +101,7 @@
       "featured": false,
       "location": "Government High School, Baggavalli",
       "highlightBadge": "45 Scholarships & 150 Kits",
-      "coverImage": "assets/images/activities/annual-day-prizes.jpg",
+      "coverImage": "/assets/images/activities/annual-day-prizes.jpg",
       "coverAlt": "Student receiving academic scholarship books and recognition from a village elder",
       "summary": "To ensure financial barriers never interrupt a child’s education, the Trust distributed notebooks, geometry kits, and merit scholarships at the start of the academic term.",
       "story": "At the start of every academic year, families in rural communities often face steep upfront costs for textbooks, notebooks, exam fees, and supplies. Rooted in the values of Baggavalli Doddasomappa, our Trust stepped in to ensure every child starts the term prepared and confident.\n\nThrough generous contributions from well-wishers and community donors, 150 students received complete back-to-school stationery kits, and 45 meritorious and economically disadvantaged students were awarded annual scholarships to support their continued high school studies.",
@@ -112,11 +112,11 @@
       ],
       "gallery": [
         {
-          "photo": "assets/images/activities/annual-day-prizes.jpg",
+          "photo": "/assets/images/activities/annual-day-prizes.jpg",
           "caption": "Recognizing student perseverance and supporting families at the start of the academic year."
         },
         {
-          "photo": "villageclass.jpg",
+          "photo": "/assets/images/villageclass.jpg",
           "caption": "Ensuring every student in Baggavalli walks to school with the tools they need to succeed."
         }
       ]

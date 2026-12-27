@@ -115,12 +115,13 @@
      Data Loading
      -------------------------------------------------------------------------- */
   function loadData() {
+    var bust = '?_=' + Date.now();
     return Promise.all([
-      fetch('data/site.json', { cache: 'no-cache' }).then(function (r) {
+      fetch('data/site.json' + bust, { cache: 'no-store' }).then(function (r) {
         if (!r.ok) throw new Error('Failed to load site.json');
         return r.json();
       }),
-      fetch('data/activities.json', { cache: 'no-cache' }).then(function (r) {
+      fetch('data/activities.json' + bust, { cache: 'no-store' }).then(function (r) {
         if (!r.ok) throw new Error('Failed to load activities.json');
         return r.json();
       })
@@ -783,17 +784,18 @@
 
     // Footer Social Links
     var socialWrap = document.getElementById('footer-social');
-    if (socialWrap && site.social) {
+    if (socialWrap) {
+      var social = site.social || {};
       var links = [];
-      var igUrl = site.social.instagram || (site.instagram && site.instagram.profileUrl);
+      var igUrl = social.instagram || (site.instagram && site.instagram.profileUrl);
       if (igUrl) {
         links.push('<a href="' + escapeHtml(igUrl) + '" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="p-2 rounded-[4px] bg-white/10 hover:bg-[#1e7a44] text-white transition-colors"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>');
       }
-      if (site.social.facebook) {
-        links.push('<a href="' + escapeHtml(site.social.facebook) + '" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="p-2 rounded-[4px] bg-white/10 hover:bg-[#1e7a44] text-white transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>');
+      if (social.facebook) {
+        links.push('<a href="' + escapeHtml(social.facebook) + '" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="p-2 rounded-[4px] bg-white/10 hover:bg-[#1e7a44] text-white transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>');
       }
-      if (site.social.youtube) {
-        links.push('<a href="' + escapeHtml(site.social.youtube) + '" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="p-2 rounded-[4px] bg-white/10 hover:bg-[#1e7a44] text-white transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.3 31.3 0 000 12a31.3 31.3 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1c.4-1.9.5-3.8.5-5.8s-.1-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>');
+      if (social.youtube) {
+        links.push('<a href="' + escapeHtml(social.youtube) + '" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="p-2 rounded-[4px] bg-white/10 hover:bg-[#1e7a44] text-white transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.3 31.3 0 000 12a31.3 31.3 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1c.4-1.9.5-3.8.5-5.8s-.1-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>');
       }
       socialWrap.innerHTML = links.join('');
     }
